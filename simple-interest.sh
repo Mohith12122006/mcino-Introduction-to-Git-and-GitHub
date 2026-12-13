@@ -14,11 +14,11 @@
 # Output:
 # simple interest = p*t*r
 
-echo "Enter the principal amount:"
+echo "Enter the principal amount in rupees = "
 read p
-echo "Enter rate of interest per year:"
+echo "Enter rate of interest per year in percent = "
 read r
-echo "Enter time period in years:"
+echo "Enter time period = "
 read t
 
 s=$(expr $p \* $t \* $r / 100)
